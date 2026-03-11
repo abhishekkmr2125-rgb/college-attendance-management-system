@@ -7,7 +7,7 @@ import { ref } from 'firebase/storage';
 
 import SearchComponent from './SearchComponent';
 const URL1 = process.env.REACT_APP_SERVER_URL;
-const URL="https://mern-attendance-app-api.onrender.com"
+const URL= process.env.API_URL || "http://localhost:6000";
 function StudentList({ studentList, attendanceData, handleAttendanceChange }) {
   const [searchResults, setSearchResults] = useState(studentList);
   const [defaultAttendanceData, setDefaultAttendanceData] = useState({});
@@ -51,7 +51,7 @@ function StudentList({ studentList, attendanceData, handleAttendanceChange }) {
 
   // Invoke the fetchFileUrls function without parentheses
   fetchFileUrls();
-}, [studentList]);
+}, [studentList, imageListRef, urls]);
 
 
 

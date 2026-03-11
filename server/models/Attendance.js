@@ -20,5 +20,5 @@ const attendanceSchema = new mongoose.Schema({
     }
   ]
 });
-const Attendance2 = mongoose.model('Attendance2', attendanceSchema);
-module.exports = Attendance2;
+const Attendance = mongoose.model('Attendance', attendanceSchema);
+module.exports = Attendance;

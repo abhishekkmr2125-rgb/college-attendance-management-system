@@ -10,7 +10,7 @@ import {
 import { storage } from "./firebase";
 import './StudentForm.css';
 const URL1 = process.env.REACT_APP_SERVER_URL;
-const URL="https://mern-attendance-app-api.onrender.com"
+const URL= process.env.API_URL || "http://localhost:6000"
 const StudentFormPage = () => {
     const [insertStudent, setInsertStudent] = useState('');
   const [formData, setFormData] = useState({
